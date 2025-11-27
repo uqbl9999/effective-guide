@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="iso-8859-1"?><Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent><Signature Id="SignOpenInvoicePeru" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>v0Oh4scOi6Lvab9Uov5RdiMepCA=</DigestValue></Reference></SignedInfo><SignatureValue>EVvEjTyaVirxI2mXeAaJDczNgkIYUMWD8DrN0fz+I4LYtj0sXw9Tdi81FqnmJf6XJotirw18/cAVV5DDclNvnlyNkE/OxyeXR1YSzpBRlr9HdCYL7emA/UHLa9efiB7K0CRN7SMuD3HSeKzddHmxRVQCWD5kUCUL1T7nzMEu+O2s7NQ4SQfokmc6nCBw6VZvfYyXNGhHCb+SgLyF7KJ+GhAQyYxTdsYcnBLiUs9qTKyR3K05gCOjGd5YfbHCok4b6CY/L3k1n7S+nvK0zlPC5h626hWvprpYfeV4zWcrrZnlr65UwJHeCjha/uMdD5DK8sb32+cmrXWvwNRTSHqkdg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=PE, L=LIMA, O=THE FACTORY HKA PERU SOCIEDAD ANONIMA CERRADA, OU=Validado por Llama.pe ER, OU=FACTURA ELECTRONICA RUC 20550728762, CN=SOFTWARE DE FACTURACION ELECTRONICA, E=rhuamani@thefactoryhka.com, STREET=JR. TOBAGO NRO. 257 URB. CEDROS DE VILLA</X509SubjectName><X509Certificate>MIIFkjCCBHqgAwIBAgIINtWoLsl5h6YwDQYJKoZIhvcNAQELBQAwRjEkMCIGA1UEAwwbTGxhbWEucGUgU0hBMjU2IFN0YW5kYXJkIENBMREwDwYDVQQKDAhMTEFNQS5QRTELMAkGA1UEBhMCUEUwHhcNMjQwNTA5MjEwMTE2WhcNMjcwNTA5MjEwMTAwWjCCATExMTAvBgNVBAkMKEpSLiBUT0JBR08gTlJPLiAyNTcgVVJCLiBDRURST1MgREUgVklMTEExKTAnBgkqhkiG9w0BCQEWGnJodWFtYW5pQHRoZWZhY3Rvcnloa2EuY29tMSwwKgYDVQQDDCNTT0ZUV0FSRSBERSBGQUNUVVJBQ0lPTiBFTEVDVFJPTklDQTEsMCoGA1UECwwjRkFDVFVSQSBFTEVDVFJPTklDQSBSVUMgMjA1NTA3Mjg3NjIxITAfBgNVBAsMGFZhbGlkYWRvIHBvciBMbGFtYS5wZSBFUjE2MDQGA1UECgwtVEhFIEZBQ1RPUlkgSEtBIFBFUlUgU09DSUVEQUQgQU5PTklNQSBDRVJSQURBMQ0wCwYDVQQHDARMSU1BMQswCQYDVQQGEwJQRTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMJd2vPsbwJyY9Bwk/mrCsU/QUHOb7Jqj2mTsGnP5qkbdUObmK3hTrXzRS6NwUe1nT6VsN/efBOlE1DaBYdwIttOu1jYB/ES1TsPhkykz7AIbZ/sQvYaerJUqi+Y0Xga5W7H+oH0SCWajVcHe0JzP1sRxJQZQzKaj6cenPchxV1mIU7JCpNsbstlc2IWB1ipiZ8SOMXV0tG9LPyjXStOP+hJVEARyXyIqiFfCK8lTobVvHxFbwsEnfM7PzcmyzJrjLHXbVR6139srkzj65QQKYkpw/iC3EhqjUjBi9F+7rcRcpU/T1kUM+Sr5oi5qNAufP0HKKWPJUVTwrwQv0e1YoUCAwEAAaOCAZUwggGRMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUXYhbretl+/5oouTZbz1XcqLvK5kwZwYIKwYBBQUHAQEEWzBZMDUGCCsGAQUFBzAChilodHRwOi8vY3J0LmxsYW1hLnBlL2xsYW1hcGVzdGFuZGFyZGNhLmNlcjAgBggrBgEFBQcwAYYUaHR0cDovL29jc3AubGxhbWEucGUwJQYDVR0RBB4wHIEacmh1YW1hbmlAdGhlZmFjdG9yeWhrYS5jb20wRgYDVR0gBD8wPTA7Bg0rBgEEAYOXdwABAAMBMCowKAYIKwYBBQUHAgEWHGh0dHBzOi8vbGxhbWEucGUvcmVwb3NpdG9yeS8wHQYDVR0lBBYwFAYIKwYBBQUHAwIGCCsGAQUFBwMEMDoGA1UdHwQzMDEwL6AtoCuGKWh0dHA6Ly9jcmwubGxhbWEucGUvbGxhbWFwZXN0YW5kYXJkY2EuY3JsMB0GA1UdDgQWBBRukXU3fFIvxqBWWVLHgv7lUdqKHzAOBgNVHQ8BAf8EBAMCBsAwDQYJKoZIhvcNAQELBQADggEBAHHPp45FldlKcmdYPcMcw8duVbkp7YD85TGHZFGd4Y0miTrZHGC5KNRfqg2IZeMnx0w9/dBmOOd0BYoyBmi8KBNW3rEu6n6wBbj9m6rRmG2oGwJcmmoMzuTmv/pXY0fCuoyzRAZoc7v4Ogj7Csoj5ruPyAcait5o9dgwZUAnLUAB1sgUIUKnqK/9N/yWVLleeX+rH+MBUuephWNnsTVFfHhGhalZdtGFSROjSUjlakvuPdyMaO4VaS1C2YvdYsvXBe3qHuj/uNTG9kV9oPLCYxsL3+apxDi8b89IPUgXW99b9hfwxeUWRK6qpmHgsWUIQ1Aa0RNFMxA41VvpTpv15u8=</X509Certificate></X509Data></KeyInfo></Signature></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID schemeAgencyName="PE:SUNAT">2.0</cbc:CustomizationID>
+  <cbc:ID>F004-01767227</cbc:ID>
+  <cbc:IssueDate>2025-10-31</cbc:IssueDate>
+  <cbc:IssueTime>22:36:33</cbc:IssueTime>
+  <cbc:InvoiceTypeCode listID="02">42</cbc:InvoiceTypeCode>
+  <cac:InvoicePeriod>
+    <cbc:StartDate>2025-10-01</cbc:StartDate>
+    <cbc:EndDate>2025-10-31</cbc:EndDate>
+  </cac:InvoicePeriod>
+  <cac:Signature>
+    <cbc:ID>IDSignSP</cbc:ID>
+    <cac:SignatoryParty>
+      <cac:PartyIdentification>
+        <cbc:ID>20100118760</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>DINERS CLUB PERU S.A.</cbc:Name>
+      </cac:PartyName>
+    </cac:SignatoryParty>
+    <cac:DigitalSignatureAttachment>
+      <cac:ExternalReference>
+        <cbc:URI>#SignatureSP</cbc:URI>
+      </cac:ExternalReference>
+    </cac:DigitalSignatureAttachment>
+  </cac:Signature>
+  <cac:AccountingSupplierParty>
+    <cac:Party>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="6">20100118760</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>DINERS CLUB PERU S.A.</cbc:RegistrationName>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty>
+    <cac:Party>
+      <cac:PartyIdentification>
+        <cbc:ID schemeID="6">20126339632</cbc:ID>
+      </cac:PartyIdentification>
+      <cac:PartyName>
+        <cbc:Name>COSTAMAR TRAVEL (AV.PARDO 255)</cbc:Name>
+      </cac:PartyName>
+      <cac:PartyLegalEntity>
+        <cbc:RegistrationName>COSTAMAR TRAVEL CRUISE Y TOURS SAC</cbc:RegistrationName>
+        <cac:RegistrationAddress>
+          <cbc:ID schemeAgencyName="PE:INEI" schemeName="Ubigeos">150122</cbc:ID>
+          <cbc:CityName>LIMA</cbc:CityName>
+          <cbc:CountrySubentity>LIMA</cbc:CountrySubentity>
+          <cbc:District>MIRAFLORES</cbc:District>
+          <cac:AddressLine>
+            <cbc:Line>AV. AVN JOSE PARDO NRO 513 NRO 0 0 0 MIRAFLORES LIMA</cbc:Line>
+          </cac:AddressLine>
+          <cac:Country>
+            <cbc:IdentificationCode listID="ISO 3166-1" listAgencyName="United Nations Economic Commission for Europe" listName="Country">PE</cbc:IdentificationCode>
+          </cac:Country>
+        </cac:RegistrationAddress>
+      </cac:PartyLegalEntity>
+    </cac:Party>
+  </cac:AccountingCustomerParty>
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="USD">68.00</cbc:LineExtensionAmount>
+    <cbc:PayableAmount currencyID="USD">63.52</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:LineExtensionAmount currencyID="USD">0</cbc:LineExtensionAmount>
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="USD">0</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxAmount currencyID="USD">0</cbc:TaxAmount>
+        <cac:TaxCategory>
+          <cac:TaxScheme>
+            <cbc:ID schemeAgencyName="PE:SUNAT" schemeName="Codigo de tributos" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05">1000</cbc:ID>
+          </cac:TaxScheme>
+        </cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item>
+      <cac:SellersItemIdentification>
+        <cbc:ID schemeID="1">1</cbc:ID>
+      </cac:SellersItemIdentification>
+    </cac:Item>
+    <cac:SubInvoiceLine>
+      <cbc:ID>1</cbc:ID>
+      <cbc:LineExtensionAmount currencyID="USD">0</cbc:LineExtensionAmount>
+      <cac:OriginatorParty>
+        <cac:PartyIdentification>
+          <cbc:ID schemeID="6">20100105862</cbc:ID>
+        </cac:PartyIdentification>
+        <cac:PartyLegalEntity>
+          <cbc:RegistrationName>BANCO PICHINCHA</cbc:RegistrationName>
+        </cac:PartyLegalEntity>
+      </cac:OriginatorParty>
+      <cac:TaxTotal>
+        <cbc:TaxAmount currencyID="USD">0</cbc:TaxAmount>
+        <cac:TaxSubtotal>
+          <cbc:TaxableAmount currencyID="USD">0</cbc:TaxableAmount>
+          <cbc:TaxAmount currencyID="USD">0</cbc:TaxAmount>
+          <cac:TaxCategory>
+            <cac:TaxScheme>
+              <cbc:ID schemeAgencyName="PE:SUNAT" schemeName="Codigo de tributos" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05">1000</cbc:ID>
+            </cac:TaxScheme>
+          </cac:TaxCategory>
+        </cac:TaxSubtotal>
+      </cac:TaxTotal>
+      <cac:Item>
+        <cbc:Description>BANCO PICHINCHA</cbc:Description>
+      </cac:Item>
+      <cac:ItemPriceExtension>
+        <cbc:Amount currencyID="USD">0</cbc:Amount>
+      </cac:ItemPriceExtension>
+    </cac:SubInvoiceLine>
+    <cac:ItemPriceExtension>
+      <cbc:Amount currencyID="USD">0</cbc:Amount>
+    </cac:ItemPriceExtension>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:LineExtensionAmount currencyID="USD">2.04</cbc:LineExtensionAmount>
+    <cac:AllowanceCharge>
+      <cbc:ID>MANEJO DE CUENTA</cbc:ID>
+      <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+      <cbc:AllowanceChargeReasonCode>50</cbc:AllowanceChargeReasonCode>
+      <cbc:Amount currencyID="USD">2.07</cbc:Amount>
+    </cac:AllowanceCharge>
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="USD">0.37</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxAmount currencyID="USD">0.37</cbc:TaxAmount>
+        <cac:TaxCategory>
+          <cac:TaxScheme>
+            <cbc:ID schemeAgencyName="PE:SUNAT" schemeName="Codigo de tributos" schemeURI="urn:pe:gob:sunat:cpe:see:gem:catalogos:catalogo05">1000</cbc:ID>
+          </cac:TaxScheme>
+        </cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item>
+      <cac:SellersItemIdentification>
+        <cbc:ID schemeID="USD">2</cbc:ID>
+      </cac:SellersItemIdentification>
+    </cac:Item>
+    <cac:ItemPriceExtension>
+      <cbc:Amount currencyID="USD">4.48</cbc:Amount>
+    </cac:ItemPriceExtension>
+  </cac:InvoiceLine>
+</Invoice>
